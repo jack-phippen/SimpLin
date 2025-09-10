@@ -48,7 +48,7 @@ List SimpLinCpp(arma::vec x, arma::vec y){
 
   //return final list of coefficients, st. error terms, 95% conf intervals,
   //etc.
-  List  finalList = List::create(_["coefs"]=betaHat,
+  List  finalList = List::create(_["coefficients"]=betaHat,
                                  _["b0SE"]=b0SE,
                                  _["b0conf"]=b0conf,
                                  _["b1SE"]=b1SE,
