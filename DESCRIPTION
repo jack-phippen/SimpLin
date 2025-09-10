@@ -1,0 +1,23 @@
+Package: SimpLin
+Type: Package
+Title: Performs Simple Linear Regression
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Jackson", "Phippen",
+      email = "jackson.phippen@colostate.edu",
+      role = c("aut", "cre")
+    )
+  )
+Description: This package performs simple linear regression for two numeric vectors. 
+  Returned are the slope and intercept coefficient estimates, 
+  their standard error terms, and 95% confidence intervals.
+License: What license is it under?
+Encoding: UTF-8
+LazyData: true
+Imports: Rcpp (>= 1.1.0)
+LinkingTo: Rcpp, RcppArmadillo
+Suggests: 
+    knitr,
+    rmarkdown
+VignetteBuilder: knitr

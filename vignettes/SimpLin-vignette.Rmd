@@ -1,0 +1,34 @@
+---
+title: "SimpLin-vignette"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{SimpLin-vignette}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>"
+)
+```
+
+```{r setup}
+library(SimpLin)
+```
+The package SimpLin is written to meet CSU's STAT 600 Hw1 requirements. It takes input vectors $X$ and $Y$ as type "numeric" and runs a simple linear regression to find estimates for the intercept and slope terms $\hat{\beta_0}$ and $\hat{\beta_1}$, as well as their standard error terms, and $95\%$ confidence intervals. These objects are returned as a list and can be parsed out in a downstream task (fixes to come).
+
+To use my version of the SimpLin package, use the function "SimpLinR." This function will first check that vectors x and y are of type numeric and have matching dimension. Additionally, the function will verify that the dimensions are greater than 2. Note the function takes inputs as SimpLin(x,y). 
+
+Consider data ran from the following [FIX THIS LATER]
+```{r}
+beta0 <- 1
+beta1 <- -1
+x <- rnorm(10)
+epsilon <- rnorm(10)
+y <- beta0 + beta1*x + epsilon
+
+slr_mod <- SimpLinR(x,y)
+head(slr_mod)
+```
