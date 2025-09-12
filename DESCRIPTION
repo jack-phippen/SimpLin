@@ -11,13 +11,15 @@ Authors@R: c(
   )
 Description: This package performs simple linear regression for two numeric vectors. 
   Returned are the slope and intercept coefficient estimates, 
-  their standard error terms, and 95% confidence intervals.
-License: What license is it under?
+  their standard error terms, and 95% confidence intervals, as well as the residuals, 
+  and fitted values. 
+License: MIT + file LICENSE
 Encoding: UTF-8
 LazyData: true
-Imports: Rcpp (>= 1.1.0)
+Imports: Rcpp (>= 1.1.0), RcppArmadillo
 LinkingTo: Rcpp, RcppArmadillo
 Suggests: 
     knitr,
     rmarkdown
 VignetteBuilder: knitr
+RoxygenNote: 7.3.3
