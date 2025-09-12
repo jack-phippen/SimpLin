@@ -14,13 +14,12 @@ devtools::install_github("jack-phippen/SimpLin")
 
 ```
 # Typical Use
-The main function of this package is SimpLinR(x,y). This functions expects:
+The main function of this package is SimpLinR(x,y). This function expects:
 - x numeric vector of length >2
 - y numeric vector of same dimension as x
 
-This function checks that x and y are the same dimension and of dimension bigger 
-than 2, and returns a list with the following outputs:
-- coefficients $\hat{beta}_0$ and $\hat{beta}_1$
+This function checks that x and y are the same dimension and of a dimension bigger than 2, and returns a list with the following outputs:
+- coefficients $\hat{\beta}_0$ and $\hat{\beta}_1$
 - standard errors of the coefficients
 - 95% confidence intervals for the coefficients
 - fitted values
